@@ -1,10 +1,7 @@
 # Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models
 
 <p align="center">
-  <img
-    src="https://img.shields.io/badge/AAAI%202027-ACCEPTED-2E8B57?style=for-the-badge"
-    alt="Accepted at AAAI 2027"
-  />
+  <a href="https://arxiv.org/abs/2602.05897"><strong>Our paper has been accepted to AAAI 2027!</strong></a>
 </p>
 
 In this paper, we propose **FaithRL**, a reinforcement learning framework for mitigating faithfulness hallucinations in SRMs. By combining implicit step-level rewards from dynamic truncated resampling with explicit PRM-based rewards, FaithRL provides fine-grained supervision to penalize unfaithful CoT reasoning. FaithRL achieves superior performance across multiple SRMs and open-book QA datasets.
